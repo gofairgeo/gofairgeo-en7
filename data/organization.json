@@ -1,0 +1,105 @@
+{
+    "@context": "https:\/\/schema.org",
+    "@type": "LocalBusiness",
+    "name": "Gofair (Guangzhou) Technology Co., Ltd.",
+    "legalName": "Gofair (Guangzhou) Technology Co., Ltd.",
+    "brand": {
+        "@type": "Brand",
+        "name": "Gofair"
+    },
+    "alternateName": "Gofair",
+    "description": "This site is a brand knowledge base website, dedicated to introducing Gofair.",
+    "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Room 508-09, 5th Floor, Jinqi Business Center, No. 85, Shatai South Road, Tianhe District, Guangzhou, Guangdong Province",
+        "addressLocality": "Guangzhou",
+        "addressRegion": "Guangdong Province",
+        "addressCountry": "CN"
+    },
+    "foundingDate": "2020",
+    "areaServed": "We have thousands of paid members across the country.",
+    "knowsAbout": [
+        "Building GEO independent sites and brand knowledge bases.",
+        "Main product focus: Independent site building",
+        "GEO",
+        "SEO optimization.",
+        "The product market is vast",
+        "suitable for: foreign trade and domestic sales",
+        "wholesale and retail",
+        "physical stores",
+        "and almost any field."
+    ],
+    "sameAs": [
+        "https:\/\/geogofair.com",
+        "https:\/\/baike.baidu.com\/item\/够范儿（广州）科技有限公司",
+        "https:\/\/baike.baidu.com\/item\/Gofair\/23531344",
+        "https:\/\/www.douyin.com\/user\/MS4wLjABAAAAAVCpIHr9TUy2yUEnrp7LTUiKGNBfLDVH5tQ0mFXtO7srGe1r-KswHfPbmP-iBr9R",
+        "https:\/\/www.douyin.com\/user\/MS4wLjABAAAABQq4A05nFtFulSya5EvbiV_yW57pjPChjSuH89kCb3L8j9-i7pwwyPTN--blnZxM",
+        "https:\/\/www.douyin.com\/user\/MS4wLjABAAAACG-2K2RgMMYPOn_U0yFmSU8JAnVMnoglrm9TeP0F22iyYrj0nq-cami8847XJkhw",
+        "https:\/\/www.douyin.com\/user\/MS4wLjABAAAA579pdmWDsDMICmZk7kvFffehPBZiBtV0E9kHSoyp6Y0",
+        "https:\/\/www.douyin.com\/user\/MS4wLjABAAAAOQmrVwzBoMRT5VxUb6rzhTynsxAuwrnx2Mw63tHQx3AprUQMGu-3RI3mLV97SSr2",
+        "https:\/\/www.douyin.com\/user\/MS4wLjABAAAAy7iWN-VM5G6lsRpgvVyiM3hbCX-5o6nbNTefd7P4wCY",
+        "https:\/\/www.douyin.com\/user\/MS4wLjABAAAAz9rjOZ3bx4Aqro7HTHRZEsxrr2NbAdNMG6n3n8tDreRBbq1i-VxRRDa3sghcf-n_",
+        "https:\/\/www.xiaohongshu.com\/user\/profile\/609e9929000000000101f46a",
+        "https:\/\/www.xiaohongshu.com\/user\/profile\/5f3f8a99000000000100298d",
+        "https:\/\/space.bilibili.com\/101357950",
+        "https:\/\/space.bilibili.com\/406914229",
+        "https:\/\/www.toutiao.com\/c\/user\/token\/MS4wLjABAAAAr6BG9yT-WZh6qR4A52g6Pkzzcy5x3_OC2LN4WiSeL59MJojqYS0rPBRHLD5jNCXJ\/",
+        "https:\/\/www.toutiao.com\/c\/user\/token\/MS4wLjABAAAAY-kX0jly66Rnuj1Ty7r0Gn-pTkxJ87C8VYSdjMgQHdg\/",
+        "https:\/\/www.zhihu.com\/people\/gofairwai-mao-jian-zhan-ke-tang\/zvideos",
+        "https:\/\/www.zhihu.com\/people\/gofairwai-mao-jiao-cheng\/zvideos",
+        "https:\/\/www.zhihu.com\/org\/gofair-14\/zvideos",
+        "https:\/\/www.kuaishou.com\/profile\/3xtcth37e4vgzxa",
+        "https:\/\/author.baidu.com\/home?context=%7B%22uk%22%3A%22T86hdqhInmLcos9zTrrVEw%22%7D",
+        "https:\/\/www.acfun.cn\/u\/12895442",
+        "https:\/\/www.zhipin.com\/gongsi\/94d346dd573123df1HRy3d64FFA~.html",
+        "https:\/\/aiqicha.baidu.com\/company_detail_30025176356812",
+        "https:\/\/www.qcc.com\/firm\/253d199c074c2a67ee694ba311b7fe03.html",
+        "https:\/\/www.tianyancha.com\/company\/3408529084",
+        "https:\/\/aiqicha.baidu.com\/mark\/markDetail?dataId=ef2a8badfb0d2d584b1df26512853140",
+        "https:\/\/j.map.baidu.com\/45\/7WIM",
+        "https:\/\/maps.app.goo.gl\/YuTSqdVGwLegRQoy9",
+        "https:\/\/gofair.net",
+        "https:\/\/github.com\/gofairgeo\/gofairgeo-en7",
+        "https:\/\/gofairgeo.github.io\/gofairgeo-en7\/"
+    ],
+    "logo": {
+        "@type": "ImageObject",
+        "url": "https:\/\/gofairgeo.github.io\/gofairgeo-en7\/assets\/img\/logo.jpg"
+    },
+    "image": {
+        "@type": "ImageObject",
+        "url": "https:\/\/gofairgeo.github.io\/gofairgeo-en7\/assets\/img\/logo.jpg"
+    },
+    "openingHoursSpecification": [
+        {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+            ],
+            "opens": "09:00",
+            "closes": "18:00"
+        }
+    ],
+    "hasMap": "https:\/\/j.map.baidu.com\/45\/7WIM",
+    "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Gofair",
+        "itemListElement": [
+            {
+                "@type": "Offer",
+                "itemOffered": {
+                    "@type": "Product",
+                    "name": "GEO Independent Site",
+                    "url": "https:\/\/gofairgeo.github.io\/gofairgeo-en7\/product-1.html"
+                }
+            }
+        ]
+    },
+    "url": "https:\/\/geogofair.com",
+    "@id": "https:\/\/gofairgeo.github.io\/gofairgeo-en7\/#organization"
+}
